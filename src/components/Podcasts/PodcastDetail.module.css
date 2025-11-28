@@ -1,0 +1,278 @@
+.container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+strong {
+  font-size: 0.875rem;
+}
+
+.header {
+  display: flex;
+  gap: 2rem;
+  background: var(--card-bg);
+  padding: 2rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+  margin-bottom: 2rem;
+  border: 1px solid var(--border);
+}
+
+.backButton {
+  background: none;
+  border: none;
+  color: var(--text);
+  font-size: 1rem;
+  cursor: pointer;
+  margin-bottom: 1rem;
+  padding-left: 0;
+  font-weight: bold;
+  display: inline-block;
+  transition: color 0.2s ease;
+}
+
+.backButton:hover {
+  color: #4da3ff;
+}
+
+.cover {
+  width: 300px;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.title {
+  font-size: 1.75rem;
+  font-weight: bold;
+  margin-bottom: 0.5rem;
+  margin-top: 0px;
+  color: var(--text);
+}
+
+.description {
+  color: var(--text);
+  opacity: 0.85;
+  margin-bottom: 1rem;
+}
+
+.genres {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.genreBadge {
+  background-color: var(--card-bg);
+  border: 1px solid var(--border);
+  padding: 0.3rem 0.75rem;
+  border-radius: 9999px;
+  font-size: 0.85rem;
+  color: var(--text);
+}
+
+.metaInfo p {
+  font-size: 0.875rem;
+  color: var(--text);
+  opacity: 0.75;
+  margin: 0.25rem 0;
+}
+
+.seasonInfo {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+
+.seasonHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.seasonDetails {
+  background: var(--card-bg);
+  padding: 2rem;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+}
+
+.seasonIntro {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.left {
+  display: flex;
+  gap: 1rem;
+  align-items: flex-start;
+}
+
+.dropdown {
+  padding: 0.4rem 0.6rem;
+  border-radius: 4px;
+  border: 1px solid var(--border);
+  background: var(--card-bg);
+  color: var(--text);
+  min-width: 140px;
+  height: 40px;
+}
+
+.seasonCover,
+.episodeCover {
+  width: 96px;
+  height: 96px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 6px;
+}
+
+.releaseInfo {
+  color: var(--text);
+  opacity: 0.7;
+  font-size: 0.875rem;
+  margin-top: 0.5rem;
+}
+
+.episodeList {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.episodeCard {
+  display: flex;
+  background: var(--card-bg);
+  padding: 1rem;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+}
+
+.episodeCard:hover {
+  transform: translateY(-4px);
+  background: var(--bg);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  border-color: var(--border);
+}
+
+.episodeInfo {
+  margin-left: 10px;
+}
+
+.episodeTitle {
+  font-weight: bold;
+  font-size: 0.95rem;
+  margin-bottom: 0.25rem;
+  margin-top: 0px;
+  color: var(--text);
+}
+
+.episodeDesc {
+  color: var(--text);
+  opacity: 0.75;
+  font-size: 0.875rem;
+}
+
+/* ACTION BUTTONS (Play + Favourite) ------------------------------------ */
+
+.actions {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+/* PLAY BUTTON */
+.playBtn {
+  background: black;
+  color: white;
+  border: none;
+  margin-top: 100px;
+  padding: 10px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  transition: background 0.2s;
+  position: relative;
+  left: 50px;
+}
+
+
+/* FAVOURITE BUTTON */
+.favBtn {
+  background: none;
+  border: none;         /* <-- removes that ugly browser border */
+  cursor: pointer;
+  margin-bottom: 100px;
+  font-size: 20px;
+  color: #999;
+  padding: 6px;
+  transition: color 0.2s;
+}
+
+.favBtn:hover {
+  color: #e63946;
+}
+
+.favBtn svg {
+  display: block;
+}
+
+.favBtn.active svg {
+  color: #e63946 !important;
+}
+
+
+/* MOBILE */
+@media (max-width: 600px) {
+  .container {
+    padding: 1rem;
+  }
+  .header {
+    flex-direction: column;
+    padding: 0.5rem;
+  }
+  .cover {
+    width: 100%;
+  }
+  .title {
+    font-size: 1.4rem;
+  }
+  .description {
+    font-size: 0.9rem;
+  }
+  .seasonIntro {
+    flex-direction: column;
+  }
+  .episodeCover {
+    display: none;
+  }
+  .seasonDetails {
+    padding: 1rem;
+  }
+  .left {
+    order: 1;
+    width: 100%;
+  }
+  .dropdown {
+    order: 0;
+    width: 100%;
+  }
+  .episodeDesc {
+    display: -webkit-box;
+    -webkit-line-clamp: 4;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+}
